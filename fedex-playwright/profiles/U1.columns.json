@@ -1,0 +1,3 @@
+{
+  "columns": ["tracking", "status", "shipDate", "recipientName", "destPostal", "weight"]
+}

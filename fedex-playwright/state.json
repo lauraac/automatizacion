@@ -1,0 +1,761 @@
+{
+  "cookies": [
+    {
+      "name": "fdx_locale",
+      "value": "es_MX",
+      "domain": "www.fedex.com",
+      "path": "/shippingplus/es-mx/shipments-overview",
+      "expires": 1774937101,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fdx_locale",
+      "value": "es_MX",
+      "domain": "www.fedex.com",
+      "path": "/secure-login/es-mx",
+      "expires": 1774939751,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fdx_locale",
+      "value": "es_MX",
+      "domain": "www.fedex.com",
+      "path": "/shippingplus/es-mx",
+      "expires": 1774919331,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fdx_cbid",
+      "value": "16402786981772319624000865625441",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806879626.424537,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_locale",
+      "value": "es_MX",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1774939751,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_redirect",
+      "value": "es-mx",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1803105992.11697,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "gdl-clientId",
+      "value": "719aa4c8-b165-4480-90a2-ceff57996630",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1803883758,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_sref",
+      "value": "(direct)",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772434158,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "demdex",
+      "value": "11193160938034472043032745917140479299",
+      "domain": ".demdex.net",
+      "path": "/",
+      "expires": 1787899756.606245,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "s_ecid",
+      "value": "MCMID%7C11433589050265474053044680208717701162",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806907756.617748,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__md_37e3e1509106449c78398835ceffef2f",
+      "value": "37e3e1509106449c78398835ceffef2f-4397016704310039",
+      "domain": "scriptseai6686.fedex.com",
+      "path": "/",
+      "expires": 1803883753.045241,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "sc_fcl_uuid",
+      "value": "O7QOH4EoaR",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1780123758,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUlCaCdDJK4FIDIUKXHaUKnVSHFRoJgA1wdiWdl9YuPC38iS1FxCzSONpYqV",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1806880306.663795,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MUID",
+      "value": "0028981F895C62E1191D8F11886E634F",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1806016306.843386,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".bat.bing.com",
+      "path": "/",
+      "expires": 1772925106.843475,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gcl_au",
+      "value": "1.1.756434399.1772324031",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1780100031,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "control_group",
+      "value": "19",
+      "domain": "www.fedex.com",
+      "path": "/",
+      "expires": 1806884031.617919,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_sfid_9c70",
+      "value": "{%22anonymousId%22:%224f49a98e1058700c%22%2C%22consents%22:[]}",
+      "domain": ".www.fedex.com",
+      "path": "/",
+      "expires": 1806907753.540759,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_evga_21b7",
+      "value": "{%22uuid%22:%224f49a98e1058700c%22%2C%22puid%22:%22FPHIedduu3Exmu5CEJXMtFvlokldx1WfE-nDX9qQ_nNbGu3sFhZpdRO9ZGSCzXA7GCcbmAOoIYQ3TMXEFQSjX0SrJxLYBvWV3WbeZH3lcjjnjMpX0VOmgh_18YsFpiaB8lKJByQYkt6622cW_WxVwA%22%2C%22affinityId%22:%220Bs%22}",
+      "domain": ".www.fedex.com",
+      "path": "/",
+      "expires": 1806907753.543546,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "xacc",
+      "value": "MX",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772351357.992693,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "cc_path",
+      "value": "mx",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1803105992.117126,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "siteDC",
+      "value": "atl",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772434157.992487,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "NID",
+      "value": "529=e-U4IZ4bUf_KkyopJZmLsCBquewfOV7R5jwwJsu-nXYpFeGzwZpoXTHfTIfWJeBvCpcioaJlJ4dTwSviAyH4VJ7IXdTBtRszVB3kbZwnsk-y8wrZ2Kjm6LpTp03VAAP7paNUNT7h4L4XDb56gQZw_kt-tEJQ-2e3nE89a-qJqvnlHT6LDd-gWcLxbs6bYsDIqe6i__v1VHwK5mkl",
+      "domain": ".google.com",
+      "path": "/",
+      "expires": 1788156037.521368,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "s_invisit",
+      "value": "true",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772349558,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_stime",
+      "value": "1772347591704",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772434158,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "s_vnum",
+      "value": "1772431199999&vn=1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772431199,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bm_mi",
+      "value": "F87C02F9DB7C6EACEAB33070C97FEB60~YAAQzR3fFxnD05icAQAA+Q4mqB5TPofKiuZp4kvAVtO8ilrVjiyez1r51qg/u+tJNLgRTF+05TRyYj9Ec1LHm9OPwV/Grm/7xjmnoCHbR389I/LEes9/mF6p/xL0lAP/8EH4E06W7O6QpHwbG7vhRgUaZnDXrlCEiXyPFV8a5afPoQsuzeD1yeMcPbh2gtVB2Fyyp6oSiOd7+e/sdb2o3AM+BmfPFfxnmiFikPRnR3hOaYFRF8+IdWXKRFYYWcDwtZqfLESgEWUdIRCpWM698N2BRh2yXkHGSfV63omYZ4qE0o7uDRLj3wgIJ4LP1QL+6i/2gHsdmNrFOCts~1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772354790.117489,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ak_bmsc",
+      "value": "465C941D4A4A45B3BA8E0BCD14A0341F~000000000000000000000000000000~YAAQzR3fFx/D05icAQAAow8mqB6WKczNv8dR7cEdPDIm1nrICUik3xQerUSPAT1eBiw9B9aaucNQbSGZPgJZclt1mSnJxp985X3wENTUd4TRt7S1KmplI6TzM0bjALh32iBa7W4BkhDjbTDzMDr2dtjAm8A3mTy6BIN19fVBdsa9rANRSIoox4CTUAlD796inxuWZ7omPxaZpemzuEtzxIXRSoTw8wsTSKmUnn7yFs9jFVv0WSLr5ypoDbrOac4uFPhg9r1q2vS5XiO+F56+YUp7PFWBOcf6Ty96czbI0uGfVVOmQasq6ad3Y7OFLJo/UeTV9OCC+HPxAK+jPhyZhXpvNvZoZtgHVMEzE0MHQ/tEIszN3F7Lci9fWONlHtQgPWDZMmTcQxdsQ+bJOo3PhN4E5SI3wC3H96hXhd2Mf1FP8CunzfU68WD/AGKjegbiPM7S9TKCTByZJK8Kbp+hHkSA4mjncWzPITTmqN/xByBIyNw9oVvWNpxPYw9iP53j3w1uXWnhRJ04",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772354790.274796,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "gpv_pageName",
+      "value": "fedex/apps/wlgn/login-credentials",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772349554,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "Rbt",
+      "value": "f0",
+      "domain": "www.fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_bman",
+      "value": "e4b75ebd85994780a89da9cab829ac5a",
+      "domain": ".www.fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PIM-SESSION-ID",
+      "value": "YNT44r7iB4pb9zJF",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gdl-cc",
+      "value": "{%22functional%22:true%2C%22analytics%22:true%2C%22tracking%22:true}",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "amlbcookie",
+      "value": "01",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "fdx_bman",
+      "value": "a7ad132ef16b1d11ed81437f57b0e27c",
+      "domain": ".auth.fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMCVS_1E22171B520E93BF0A490D44%40AdobeOrg",
+      "value": "1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "s_cc",
+      "value": "true",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_svs",
+      "value": "{\"c\":{\"1\":true,\"2\":true,\"3\":true},\"ct\":1772347752942}",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "optimizelyOptOut",
+      "value": "false",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1787899752.954479,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "inqBSes_10006050",
+      "value": "",
+      "domain": "fedex.digital.nuance.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "inqState_10006050",
+      "value": "%7B%22VA%22%3A%5B%5D%2C%22_loy%22%3A4%2C%22_ssQ%22%3A%5B%222026-03-01T06%3A46%3A55.234Z%22%2C%222026-03-01T04%3A43%3A50.552Z%22%2C%222026-03-01T01%3A06%3A39.303Z%22%2C%222026-02-28T23%3A07%3A33.828Z%22%2C%222026-02-28T23%3A07%3A32.795Z%22%5D%2C%22_slq%22%3A%5B%5D%2C%22_cct%22%3A0%2C%22_sqc%22%3A0%2C%22_slc%22%3A0%2C%22cfl%22%3A9223372036854776000%2C%22crp%22%3A%22https%3A%2F%2Fwww.fedex.com%2Fsecure-login%2Fes-mx%2F%23%2Fcredentials%22%2C%22ace%22%3A0%2C%22ert%22%3A0%2C%22eca%22%3A0%2C%22tis%22%3A-2208967200000%2C%22aB9%22%3A0%2C%22isSL%22%3A1%2C%22sst%22%3A1577858400000%2C%22ric%22%3A2%2C%22LDM%22%3A%7B%22lh%22%3A%5B%7B%22id%22%3A-1%2C%22cg%22%3A%5B%5D%7D%2C%7B%22id%22%3A-1%2C%22cg%22%3A%5B%5D%7D%2C%7B%22id%22%3A-1%2C%22cg%22%3A%5B%5D%7D%2C%7B%22id%22%3A-1%2C%22cg%22%3A%5B%5D%7D%2C%7B%22id%22%3A-1%2C%22cg%22%3A%5B%5D%7D%5D%7D%2C%22CHM%22%3A%7B%7D%2C%22fst%22%3A1772320053828%2C%22lst%22%3A1772347615234%2C%22_ist%22%3A%22ELIGIBLE%22%2C%22_sesT%22%3A9424%2C%22C2CM%22%3A%7B%7D%7D",
+      "domain": "fedex.digital.nuance.com",
+      "path": "/",
+      "expires": 1803883753,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "inqVital_10006050",
+      "value": "%7B%22INQ%22%3A%7B%22custID%22%3A%227104263088169554621%22%7D%2C%22v%22%3A3%2C%22vcnt%22%3A8%2C%22vtime%22%3A1772347753939%2C%22_acid%22%3A%22-1%22%2C%22_ss%22%3A%22unsold%22%2C%22CHM%22%3A%7B%22lpt%22%3A0%2C%22lastChat%22%3A%7B%7D%2C%22lastCallId%22%3A0%7D%2C%22_is%22%3A1772347753939%2C%22_iID%22%3A%2271042630881695546211%22%2C%22_ig%22%3A%22CHAT%22%7D",
+      "domain": "fedex.digital.nuance.com",
+      "path": "/",
+      "expires": 1803883753,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "inqSession_10006050",
+      "value": "%7B%22_svMs%22%3A-1%2C%22_aTyp%22%3A3%2C%22ipv%22%3A%22%22%2C%22ipa%22%3A%22%22%2C%22dvt%22%3A%22DesktopWeb%22%2C%22mxAG%22%3A10009067%2C%22cuNA%22%3A%22You%3A%22%2C%22loLA%22%3A%22es_MX%22%2C%22laLA%22%3A%22LAC_ES%22%2C%22laAA%22%3A%22AMEA%22%2C%22yti%22%3A%22No%22%2C%22nti%22%3A%22No%22%2C%22ddf%22%3A0%2C%22obpf%22%3A0%2C%22adm%22%3A%22%7B%5C%22language%5C%22%3A%5C%22es-US%5C%22%2C%5C%22NinaVars%5C%22%3A%5C%22%7B%5C%5C%5C%22source%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22environment%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22fdx_locale%5C%5C%5C%22%3A%5C%5C%5C%22es_MX%5C%5C%5C%22%2C%5C%5C%5C%22countryCode%5C%5C%5C%22%3A%5C%5C%5C%22MX%5C%5C%5C%22%2C%5C%5C%5C%22invocationpoint%5C%5C%5C%22%3A%5C%5C%5C%22https%3A%2F%2Fwww.fedex.com%2Fsecure-login%2Fes-mx%2F%23%2Fcredentials%5C%5C%5C%22%2C%5C%5C%5C%22currentPage%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22pageMarker%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22ipAddress%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22deviceType%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22SocialNinaParameters%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22businessRuleName%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22clickedYesTrackingIntent%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22clickedNoTrackingIntent%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22timeClickedYesTrackingIntent%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%2C%5C%5C%5C%22timeClickedNoTrackingIntent%5C%5C%5C%22%3A%5C%5C%5C%22%5C%5C%5C%22%7D%5C%22%7D%22%2C%22pcID%22%3A%7B%7D%2C%22C2CM%22%3A%7B%7D%2C%22CHM%22%3A%7B%22pmor%22%3Afalse%7D%2C%22auu%22%3A0%2C%22chat%22%3A%7B%22aMsgCnt%22%3A0%2C%22cMsgCnt%22%3A0%2C%22launchPageId%22%3A-1%7D%2C%22_ssID%22%3A%2271042630881695546214%22%2C%22rd%22%3A%22www.fedex.com%22%2C%22sest%22%3A%22%22%2C%22_sT%22%3A139%2C%22ltt%22%3A1772347753939%7D",
+      "domain": "fedex.digital.nuance.com",
+      "path": "/",
+      "expires": 1803883753,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ab45335bc623e59",
+      "value": "_8n0yPwkgMGeoPC9FsSg22IX1Dk.*AAJTSQACMDIAAlNLABxTK0Q2ZlcwTUlMMU5aalNieWpIQ0RLV2F4NFU9AAR0eXBlAANDVFMAAlMxAAIwMQ..*",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "SameSite",
+      "value": "None",
+      "domain": "api.fedex.com",
+      "path": "/",
+      "expires": 1772347787.456287,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_login",
+      "value": "|_8n0yPwkgMGeoPC9FsSg22IX1Dk.*AAJTSQACMDIAAlNLABxTK0Q2ZlcwTUlMMU5aalNieWpIQ0RLV2F4NFU9AAR0eXBlAANDVFMAAlMxAAIwMQ..*",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fcl_uuid",
+      "value": "O7QOH4EoaR",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fcl_fname",
+      "value": "Eurice",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fcl_contactname",
+      "value": "Eurice+Uwu",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_bman",
+      "value": "e2cd30de5fc9f9fec5ec0bd6f6866a7f",
+      "domain": ".api.fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "s_sq",
+      "value": "%5B%5BB%5D%5D",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMCV_1E22171B520E93BF0A490D44%40AdobeOrg",
+      "value": "359503849%7CMCIDTS%7C20513%7CvVersion%7C5.0.1%7CMCMID%7C11433589050265474053044680208717701162%7CMCAAMLH-1772952556%7C7%7CMCAAMB-1772952556%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1772354956s%7CNONE%7CMCAID%7CNONE%7CMCCIDH%7C1563540102",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806907756.62565,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ADRUM_BTa",
+      "value": "R:41|g:d1f1e2aa-ac92-4243-adf6-f8fb22caadf6|n:fedex1_b2302943-9419-49fb-b06e-405cc744a61c",
+      "domain": "api.fedex.com",
+      "path": "/",
+      "expires": 1772347787.456231,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ADRUM_BT1",
+      "value": "R:41|i:16096338|e:326",
+      "domain": "api.fedex.com",
+      "path": "/",
+      "expires": 1772347787.45636,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ADRUM",
+      "value": "s=1772347757469&r=https%3A%2F%2Fwww.fedex.com%2Fsecure-login%2Fes-mx%2F%3F381707024",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_abck",
+      "value": "C515ABDBB107EE38C6F8E4F678B78F73~-1~YAAQxx3fF0vs0Z6cAQAABJYoqA9/GNnSJTAKcjpqhUOc7PJVvLfjhblJ+nA53q4KovXKw7G3gXDCk3WIUsX8Ql88YN5c4C1CET0Ervc+Lq1Jl7nrDwjQsyOpTHQuiWM+U75ZANuPhA8AC8xgsbVxJt46Ed/NCdU/GHbsPNPqkAv9ghnVq+5eC+I/gmdHHeOUWMMgG8lDV/pMxXBjqOe6hKmzpFYSYdy7tybEEctSGyNv3bPIr/93dNxUgufSAkcNMdWm6jHts0tLfFK8yd51Qy6xm0snECQWe86hkHLilyYlOi/b1+gOVKmoTWvIWDNlBF3gSh/FA2cy518MOW+39FYPUUl8VgvCRV69dimtgNuXiXaHFIYjE4KFofRV0IQzu2FAIYkPRN/SifUVJ/92HNKG4kdk6/7rff8dYosb5GepUDSMXxQNsayDkLwk16w1+9Dzx5LsfqPoDXDQnYJ62dcNmL4XQV33TWZljw4ctLSJ8XxehhVPZQSJw8S+FLIFRag24s4GwihhsqrDN34O//mkS2YgEUyic2Mi5NKUxbtNs+k4w30rDPlNNXbWTbhC4F3oGfg3nLBI9m6/vJJw5bxnBIgzB6X0We5bbjzDRl90jUUBynJLyxh1MWYhaCxa1cXnLBwce9LGBJBRyrhN8potGmtuR4L1Te/9HzXeNsPFk8Wx9aV3QuBwIEDjiRIgnLkpsktYTsriz1fR8sFrxmBlJNbC/tEQUYavoHhK/eARxp9jYzObEFIKKvMihn1iRR1GmNxhT4RnRN6nCht9EMv56QjSmFP6y+QFn4uz1s09QPOV8xo/reCDXBg9fl6nRbfjbf1WUx+f9EScx4d+s1D9hWJvzPaO+bMWoRO13GJ+~-1~-1~1772351290~AAQAAAAF%2f%2f%2f%2f%2f1Fy7mi0K%2f3pybYrZuAlkrxuAQ6IUEa%2fTopINev06ztzb9TDKzo%2fNL0tfRv4KStDpsmvvONPKBcsAuGUj0bnijExZJCG84%2f8NqYv~-1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1803883757.746616,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bm_sv",
+      "value": "4795FB99E57B8F37A433300D38723D8A~YAAQxx3fF0/s0Z6cAQAAEpcoqB4NPo6fLZEbi/CC6yhGgOMErkcpg1F0X+wxekn10v2aGhn4NRUidSAq9468ffJS4kRvISYkxZ66SnkqcM9UUpUjiyFyGF8FFQcRy/9vChUTqRPi9H96AyLXjR3gri7Emw93QNM5lS9tF94vMNtbQgckAf2MM5hHNGxHKyhAxjL9w20YSq/uzLJTQzYsfRBdj1WJu0wNVb9IheVgoGl4zs9Ly7743xIe2jtxzdLH~1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772354791.017998,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bm_sz",
+      "value": "7DF79E93B0467FB23CA3A67789585BA1~YAAQxx3fF1Ds0Z6cAQAAE5coqB6VwK2oNdIWwKsgKxqfBTuaKO+PPnj6+h82sA9kLzIeNvSuJe2lSIFQvbx5v8RO8/RnTc/tiOoLqOA9YYUpwSZWHxR2QXEeAtOIFLdN1Q3ACTsPNhFfyT+iQuTb6Eb64ERELkg7k2ORMJNT8kv7fXZ1c0rsvhoEA5Za6zEZZ9qjGWcy3ooSVRs92lX0LK0WVfhmJTBjQMPu8BU0kczBLuFJ7YDPPF//7US9kJcVDeGyWKsZqEkaNJVXIjYkr8S0/prBu+kHxjOg1ewcANzXfe0O4sP7yDcj842eIWb9QFE+bNo/y+l5mw3D1VsTjkaqcXgf6rPe7HDXwktqgLqrkQtTpngta2UjgMtkqYngEqiZ/FOBqt8e5RaicSyfa52D00J4BWmUuo0OZNaLZOEdpcYkKXO1d7YrMMhJoNKsZBpGr90C9O7xE9NUl0JgYUxV+yQta5cyQQejLRBv5z280nK6PlfzYQ/xQg==~3487300~3290937",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772362090.01814,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBTGCORS",
+      "value": "IL+s94tfGr9PWw0cYBrHXaP+pLSUDK1JdjM7ZBjXG3oO+TDkwTsZ1WDzTBn/on0tWyUL5mK9I64N42BA5rNKGwcpXrFBpt+v5RCcAdCEAimidxsRrPprh9E0/pm1MHfMnmU4+wpkEFlTliEMQP7g0GskEDMXgDuPGODYtVdrOUU3ZTjQ1iM=",
+      "domain": "fedexcorp.us-6.evergage.com",
+      "path": "/",
+      "expires": 1772952558.260113,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "at_check",
+      "value": "true",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "mbox",
+      "value": "PC#c0625681385f43b0a52243f417e262b6.34_0#1835589889|session#d5506fd0c502437b8e656f380e375a9c#1772349619",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806907758.332986,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.fedex.com",
+      "localStorage": [
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RL4a37a814645a4ba7b971e083622fb30e.pageView",
+          "value": "78"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RL24701cd2937148e3b6797fc5f0b6c7dd.pageView",
+          "value": "78"
+        },
+        {
+          "name": "userLoggedInFlag",
+          "value": "true"
+        },
+        {
+          "name": "tgt:tlm:29",
+          "value": "{\"execution\":315.5,\"parsing\":0,\"request\":{\"dns\":9.5,\"tls\":45.6,\"timeToFirstByte\":69.2,\"download\":0.6,\"responseSize\":298},\"telemetryServerToken\":\"P9c48bxzLYzMZ9NaKCqiKHJ0EG278wNY2z2I6n2ox2M=\",\"mode\":\"edge\",\"features\":{\"executePageLoad\":true,\"prefetchViewCount\":1,\"decisioningMethod\":\"server-side\"},\"requestId\":\"b2b04819679b4e39a6034e5e65040e45\",\"timestamp\":1772347758672}"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RLe9275d4698f24e6686ffca9b82250b38.pageView",
+          "value": "78"
+        },
+        {
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":21,\"timeouts\":0,\"errors\":0,\"creationTimeMs\":1772345087254},\"expires\":1780121087254}}"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RLd279c5d6d28547ae878863efa222161b.pageView",
+          "value": "78"
+        },
+        {
+          "name": "aphishi-saved-data",
+          "value": "{\"aphishi-workstation-id\":\"37e3e1509106449c78398835ceffef2f-4397016704310039\",\"aphishi-last-user\":\"uwueurice@gmail.com\",\"aphishi-super-secret-keyword\":\"KicY367\",\"aphishi-opacity\":\"default\",\"aphishi-look\":\"default\",\"aphishi-win-type\":\"default\",\"aphishi-lang\":\"default\",\"aphishi-animation\":\"true\",\"aphishi-window-showed\":\"false\",\"aphishi-login-page\":\"/secure-login/es-mx/\",\"aphishi-clast-user\":\"uwueurice@gmail.com\"}"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RLd4439ee49e0d4ee0a8c0edc303d4ab14.pageView",
+          "value": "78"
+        },
+        {
+          "name": "ucData",
+          "value": "{\"gcm\":{\"adsDataRedaction\":false,\"adStorage\":\"granted\",\"adPersonalization\":\"granted\",\"adUserData\":\"granted\",\"analyticsStorage\":\"granted\"},\"consent\":{\"services\":{\"BJf5EjOi-X\":{\"name\":\"Adobe Analytics\",\"consent\":true},\"nGKcQgAF\":{\"name\":\"Adobe Launch\",\"consent\":true},\"kRxfPW6E32FZqo\":{\"name\":\"Agility Loyalty\",\"consent\":true},\"MXpbAHqHeO_r38\":{\"name\":\"Akamai\",\"consent\":true},\"46T5SgWl4M04T8\":{\"name\":\"Amazon CloudFront\",\"consent\":true},\"Sk9kb5VoOi-7\":{\"name\":\"Amplitude\",\"consent\":true},\"TDljJAdtQzO21h\":{\"name\":\"AppDynamics\",\"consent\":true},\"q6EmBBPoySkRJs\":{\"name\":\"Brandfolder\",\"consent\":true},\"y63_tA0F0sm0_W\":{\"name\":\"Business Wire\",\"consent\":true},\"bTLEINIQFxRzKq\":{\"name\":\"Canva\",\"consent\":true},\"iONrYLmnn\":{\"name\":\"CJ affiliate\",\"consent\":true},\"HkIVcNiuoZX\":{\"name\":\"Cloudflare\",\"consent\":true},\"w8rDkjxj\":{\"name\":\"ContentSquare\",\"consent\":true},\"JZb-2_sb0qbBPt\":{\"name\":\"Coveo\",\"consent\":true},\"CQ-LKnlJe97wbF\":{\"name\":\"FedEx Essential Cookies\",\"consent\":true},\"pJ4PUdAOkgRS6_\":{\"name\":\"Google Maps\",\"consent\":true},\"BJ59EidsWQ\":{\"name\":\"Google Tag Manager\",\"consent\":true},\"qywu3k3IgOVytP\":{\"name\":\"Kaltura\",\"consent\":true},\"fmq5LxcxX\":{\"name\":\"LiveAgent\",\"consent\":true},\"harQzo_Qz\":{\"name\":\"Magento\",\"consent\":true},\"U8QkTd2W\":{\"name\":\"Mapbox\",\"consent\":true},\"Em4TJs9TTLKVdr\":{\"name\":\"New Relic\",\"consent\":true},\"7tKmD8ojxFJD7D\":{\"name\":\"Nuance\",\"consent\":true},\"BJSN54susZX\":{\"name\":\"Optimizely\",\"consent\":true},\"0QVzRHXZX\":{\"name\":\"Qualtrics\",\"consent\":true},\"rH1vNPCFR\":{\"name\":\"Sentry\",\"consent\":true},\"H2WjA7gAGV4eB3\":{\"name\":\"Tech Lab CDN\",\"consent\":true},\"H1Vl5NidjWX\":{\"name\":\"Usercentrics Consent Management Platform\",\"consent\":true},\"BJz7qNsdj-7\":{\"name\":\"YouTube Video\",\"consent\":true},\"0vHbD98mH\":{\"name\":\"Adobe Audience Manager\",\"consent\":true},\"8L9bkqYbV\":{\"name\":\"Adobe Target\",\"consent\":true},\"B-1VB0NZRdP8Kj\":{\"name\":\"AppNexus\",\"consent\":true},\"UiXdWB_l\":{\"name\":\"Azure Application Insights\",\"consent\":true},\"BJb4e5NjOjb7\":{\"name\":\"BIDSWITCH\",\"consent\":true},\"BgFFtPqMi\":{\"name\":\"Everesttech\",\"consent\":true},\"7JLfXSxbIYm1Pv\":{\"name\":\"Exelate (Data)\",\"consent\":true},\"n1hCTnCxy\":{\"name\":\"Eyeota\",\"consent\":true},\"ByP4x94sdsW7\":{\"name\":\"Flashtalking\",\"consent\":true},\"pGKIfKZMn3Wb9N\":{\"name\":\"Forsta\",\"consent\":true},\"eo-Yd5TUcBWbzF\":{\"name\":\"Glassbox\",\"consent\":true},\"7M0cXS2pQ\":{\"name\":\"Google Ad Manager\",\"consent\":true},\"twMyStLkn\":{\"name\":\"Google Ads Conversion Tracking\",\"consent\":true},\"HkocEodjb7\":{\"name\":\"Google Analytics\",\"consent\":true},\"TWNjdeK4OtaKYS\":{\"name\":\"IntentIQ (Ad Sync)\",\"consent\":true},\"9Kbj9eQT7bIBSY\":{\"name\":\"JobADX\",\"consent\":true},\"HaQk6QBVp_EHhu\":{\"name\":\"Kargo\",\"consent\":true},\"CIYR_A-Kh\":{\"name\":\"Lead Forensics\",\"consent\":true},\"JQ2XQxIk\":{\"name\":\"LinkedIn Insight Tag\",\"consent\":true},\"BkqzgqNiOiWm\":{\"name\":\"LiveRamp\",\"consent\":true},\"BkpMg9NidsZ7\":{\"name\":\"Lotame Solutions\",\"consent\":true},\"J05PmJuvt36qTe\":{\"name\":\"Meta Pixel\",\"consent\":true},\"rkRAg94jdjWm\":{\"name\":\"MGID\",\"consent\":true},\"jzMEq56vW\":{\"name\":\"Microsoft Clarity\",\"consent\":true},\"zWcIXL1Vo\":{\"name\":\"Neustar\",\"consent\":true},\"HJIge94oOi-7\":{\"name\":\"OpenX Software\",\"consent\":true},\"r1EWc4iuj-X\":{\"name\":\"Outbrain\",\"consent\":true},\"QliXrtk-xTUsme\":{\"name\":\"Paradox.AI\",\"consent\":true},\"HkYd5VjOiZm\":{\"name\":\"Pardot\",\"consent\":true},\"9Q2qrmB3\":{\"name\":\"Pinterest\",\"consent\":true},\"tHLJODIECSiWn0\":{\"name\":\"ProMarket (Advertising)\",\"consent\":true},\"rkd49ViuoWQ\":{\"name\":\"Quantcast\",\"consent\":true},\"ZglHJrjn\":{\"name\":\"Reddit Advertising\",\"consent\":true},\"lok0BO6D29tCkY\":{\"name\":\"ROKT\",\"consent\":true},\"5gZZ4e1vMbZ_Ia\":{\"name\":\"Rythm Xchange\",\"consent\":true},\"wFxuQvYX8MhkWv\":{\"name\":\"Salesforce Marketing Cloud Personalisation\",\"consent\":true},\"TO_2hIPsmecp_m\":{\"name\":\"simpli.fi\",\"consent\":true},\"Byt-l54i_i-Q\":{\"name\":\"Smaato\",\"consent\":true},\"QcD9GVNXZ\":{\"name\":\"Snapchat\",\"consent\":true},\"HJhd5Vodj-m\":{\"name\":\"SnowPlow\",\"consent\":true},\"Jx4E1DDCJ3mJEC\":{\"name\":\"Sovrn / Lijit (Advertising)\",\"consent\":true},\"HkMucNoOjWX\":{\"name\":\"Taboola\",\"consent\":true},\"S1N-x54o_oW7\":{\"name\":\"Tapad\",\"consent\":true},\"H1oylqNodiWm\":{\"name\":\"The Rubicon Project\",\"consent\":true},\"6-qobRfu\":{\"name\":\"TikTok Advertising\",\"consent\":true},\"H1QMcEsusbm\":{\"name\":\"TradeDesk\",\"consent\":true},\"-hEf8bTr4tyFPB\":{\"name\":\"TripleLift (Advertising)\",\"consent\":true},\"W-HOHMTVq\":{\"name\":\"Twitter Conversion Tracking\",\"consent\":true},\"i0hfetT1L32DqM\":{\"name\":\"Upsellit\",\"consent\":true},\"HDgHqlS_c\":{\"name\":\"Yahoo\",\"consent\":true},\"_dq05UfFA\":{\"name\":\"Yext Analytics\",\"consent\":true},\"XL7559yNs\":{\"name\":\"ZoomInfo\",\"consent\":true}}},\"ui\":{\"language\":\"en\"}}"
+        },
+        {
+          "name": "ak_a",
+          "value": "C515ABDBB107EE38C6F8E4F678B78F73"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RLd9a93f6564f04f17bb6a2e7f63f7f387.pageView",
+          "value": "78"
+        },
+        {
+          "name": "ADRUM_XD_AGENT_INFO",
+          "value": "{\"ver\":\"20.9.0.3268\",\"id\":\"XD_631f3fc0_3326_548d_d362_208668581795\",\"ttl\":1772924798920}"
+        },
+        {
+          "name": "access_token",
+          "value": "\"l7xx474b79016a4d4ec5a60bf7a7e5e7e6fe\""
+        },
+        {
+          "name": "fdx_optim",
+          "value": "{\"id\":\"a4b653a9-7800-4f02-ac39-3c32f9379ba5\",\"expire\":1774738904513}"
+        },
+        {
+          "name": "aphishi-lws_at",
+          "value": "{\"tt\":1772347754042,\"u\":\"uwueurice@gmail.com\",\"t\":\"ff0897ffb3d47d07903a363afc8d1c3f261d4eaa1211342f72\",\"i\":\"input#username\",\"l\":\"https://www.fedex.com/secure-login/es-mx/#/credentials\",\"p\":true,\"e\":[\"[data-e49c=\\\"3e\\\"]\",\"#invalidCredentials\"]}"
+        },
+        {
+          "name": "com.adobe.reactor.core.visitorTracking.sessionCount",
+          "value": "43"
+        },
+        {
+          "name": "com.adobe.reactor.core.visitorTracking.pagesViewed",
+          "value": "78"
+        },
+        {
+          "name": "tgt:tlm:lower",
+          "value": "28"
+        },
+        {
+          "name": "shipment-form-ready",
+          "value": "{\"htmlLoad\":1246,\"initial\":148,\"initializeApp\":4116,\"defaultSchemasLoaded\":0,\"storesCreated\":565,\"shipmentForm\":1429,\"totalShipmentFormLoad\":3388}"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RLaf6428274e094e2c91aa0fdbb2603478.pageView",
+          "value": "78"
+        },
+        {
+          "name": "tgt:tlm:upper",
+          "value": "29"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RL967853afd4f246619e454ed326b6fb1a.pageView",
+          "value": "78"
+        },
+        {
+          "name": "ADRUM_CLIENTINFO",
+          "value": "{\"seqId\":922,\"clientId\":\"XD_631f3fc0_3326_548d_d362_208668581795\",\"agentId\":\"XD_631f3fc0_3326_548d_d362_208668581795\"}"
+        },
+        {
+          "name": "ak_ax",
+          "value": "-1"
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RL841eda09907e416f9fdb8ff5260e7464.pageView",
+          "value": "78"
+        },
+        {
+          "name": "profile-id",
+          "value": "3621869964-2208720567-1641883290"
+        },
+        {
+          "name": "ADRUM_AGENT_INFO",
+          "value": "{\"ver\":\"23.10.0.4353\",\"id\":\"57d73a22_c497_2ca2_99aa_54442d574063\"}"
+        },
+        {
+          "name": "LMRMCP",
+          "value": "2026-03-01T00:13:51.617Z"
+        },
+        {
+          "name": "ucString",
+          "value": "N4IgbgpgTgzglgewHYgFwEYA0ICucBq08yaIAzAHToAMl1I2AxsgC5QIA2H0AkgCakAbNQAcgwQDNhIxgCMJAdnQRqghQtlkZsvtQAsggJwAmAIYBWPbPOGyfMunMTzI06cPpTEDSL3UJEGSmEtZ8xgwgHKZIAOY4pjEQpBAwETAQLCxwsWigLACeAA5JqCAA4gAiAAoAShFwAqUAcnrmADIAtAAqpgDqANIAqmQITQBCEZCwiCil6IIiFOaCSwsgAL7YOIV8piwQfACCLGjo6sZkxn5kqq1bO3sHY/mkyIeMjBCFLIdcAMrQMBwT6pJhQCCPI4nDDnByGBTUYzw8zYcEARzw4MaElMHHS2BgLD2OFSpUObTaAH1DgBhGkAUSqXXpFQiBWKpHpAA0qm0eDSeF0IgALUwwYWkPiGIyGczzQLmUyMEToPiMCRkWUWCAQIyyBH62RGVoLPQOUzyBR6PhqajShSCMiyNzGYwKRjoNKA4EQfikgDaAF1sDFCow/nAYkhcWgcXiINhsvsoEqsiRSiToBsgA==="
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1772347753469"
+        },
+        {
+          "name": "ADRUM_XD_AGENT_ID",
+          "value": "XD_631f3fc0_3326_548d_d362_208668581795"
+        },
+        {
+          "name": "GULP_SC2",
+          "value": "ZXlJbVlteG5KQ0k2TUM0MU5qWTJPVFk1T0RrME1qWTROamN5TENJakpGTmVJam93ZlE9PQ=="
+        },
+        {
+          "name": "com.adobe.reactor.core.maxFrequency.RLdd3c45e6431e4fa1bfe49fd34854d1bb.pageView",
+          "value": "78"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "cookies": [
+    {
+      "name": "siteDC",
+      "value": "atl",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772507837.87047,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "xacc",
+      "value": "MX",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772425037.870852,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_cbid",
+      "value": "21768874661772421433101130181511",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806981434.59246,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "Rbt",
+      "value": "f0",
+      "domain": "www.fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_bman",
+      "value": "b5de8f622929d2fdeb8d27ea07dcdfdf",
+      "domain": ".www.fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "PIM-SESSION-ID",
+      "value": "tF4duK0LcFkIdNai",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "optimizelyOptOut",
+      "value": "true",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806981435.398716,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_locale",
+      "value": "es_MX",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772507836.413624,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "fdx_redirect",
+      "value": "es-mx",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772507836.413704,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bm_mi",
+      "value": "E8C3F9ACF036E82B0639622B281A4DD5~YAAQzR3fF60CMZmcAQAARNKMrB4t8uyKmA2F705h9y8LxRE87TTQJ5Rio7SJHkEA6hKFyMsKhW3agzmzx7eu8XvY2S+bT7HY5YPP9HCyieQKkTMk9y7cpPCobzPrty3XaqkxjCrUlLNcyvF4YL01XjIzN7hByFNLC06ap7hhyQ3AdQz4mA0YzUQWa011H4eNpbhNLDsMLdm/6MWRWv5LcEjEHRqAnNwCINQAQzNnbMAqs9H1sUNdx4AnEBe5A9GCc2Mr6ifXViG3eomEvVPx0C67QejoA24gvM7pRqZDGb/XKSZiRajt+jEajmJXdlEx6iGBurJl5kWagRiA~1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772428634.41377,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "bm_sz",
+      "value": "2D9968FC4DE9227B2986A17C5E1A9E5B~YAAQzR3fF68CMZmcAQAARNKMrB61jFzi6xKmJhXoXZ4nszwrLcWkCX7EeyUN3JuVs8jjHGTIQPzVbO7pPv+FKz7UR40f88IUtBl31oasUIuvpwgVqJJKzHlAolrcwu648DQ/uWzbjP5+mJp8dFn5KjghIHFenLEGB4R++II05tXdKe4RfGsK8YQG4jgMs6FQc7HIzUYb6onuV0suiuD5wZVF+QC3XVdTeKZc1c846IkF7yh0toSlFwUsJNoT38P2YP+Ihmcrpi49jpiAHSuWNnxL/NtWyZ3OKXr6cEcOeM4MDVbTcLo3BJZ2+YI0m7pBe4N2lWpLp0TyYMrg95OPX3Qm0WOHlsbYBpLUhnHK+sBD3kfdTtLwnGEjnhTYJcLgUhrtbngWzzHgZ+eFjDHNV4kbotmjbA56+CQLFqaP9pNEMLG40amHI28=~4535108~3163187",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772435834.413919,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "gdl-clientId",
+      "value": "8d3c90cb-7db7-48fe-af39-cea008910427",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1803957437,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "s_invisit",
+      "value": "true",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772423237,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_sref",
+      "value": "(direct)",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772507837,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "g_stime",
+      "value": "1772421436454",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772507837,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "s_vnum",
+      "value": "1772431199999&vn=1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772431199,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ak_bmsc",
+      "value": "FE0CD854E1DDC973A01325BC461F57C3~000000000000000000000000000000~YAAQzR3fF7kCMZmcAQAAKtOMrB4ImP0Km0Kgidw5KW8yQNsK19kwwSwkOFMbalMYCGsJQ9bzPlEJXPEzveo4cGUMnzVoq3uCWzFUW+4IZ5G+BmWg70vgjWNuA86iwUapnuzKoXjZkEmuI4RuEzUwyv9evKfc7KaBUWO4xW86tk03V80etTsrdkLcAcHcZNZY2eQFmmSSaM7hIafWP5RB/ZPJryk0LepD0VQwNOrnUp2P3ZBJeKIaI5FVE7lXbH5SDQFVcHxSoZQkrNa971CdLapOrQ/HvYBoW8bdAMR79OH2EDFOWYgCTRb0c1GbM4bbfuloMlS7EMPJ4h8pPrY9oaPuU9Bl3ecaNigvbjq3SnUJHM9UWCxmii2QwEDsTCR+YidSh7b8TMY5HQeJW2SuXc3tEpjXzG99a39nQOd2p9j9NKr8BOnR9v42R/VlsdfnM2jgtaiF2OLzeDY4579fSoVCSoVBYcnhfw1/o7YGxzbE0hOby+OWZiErqD4hiy6ormtnvNgVGmcU",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772428633.645998,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_abck",
+      "value": "2672F4BD931BDE44BB18CEA9666AA000~-1~YAAQzR3fF84CMZmcAQAAi9SMrA+rCVauJeb+GAJ/f9u49SQJofPPObBA9Bo/RRSWAwtzvJCln/SS+DLfAFpxlIR+YUAEZQNACnrQLKEfXEvwxN/988PIbXvrA895TBUt5jbFJV3I2KoySUz834f+OpkFdHFv4wIy4Wgw6eHHbxaZ1yKabzNCBSF2OFXdtGro7sqEXdMFVaN7WmZX6cn0WiA94/kgquhl6C8A6qkKnDl+GmfoPJrtrcLh3sjjbddyjIN4ajaxHv+HlqDszJ6LCCE8Dr1vopAU842uvVuvwNfSl25Jv9O6tzQPwO2XJPvMUYeow2bxDspV/j/IDxDmfBW0IS7QURR1iFCJ2eJdPj+IbktUcovPR30pMwdnZd8pi8SczPe0Z6QWVmL1w7KCzRLojlzUC0fU9gDNsvuhyxj673tKRvSUqFal1BjHAFsjDPIEBpORZK1IfnWiTwot7zMWV+3G7LMosATgvTUAzCVs5s1Sh8Lpc3DvQAwD1TbzM9bRZ/DeRVUj974Om0e6A8OvSKBqKMoadkYPnulKrqEGxucXpa7MzihqHB0VmO30JlYMhwyfNwfg9KAjP3swUxVGlyo=~-1~-1~1772425035~AAQAAAAF%2f%2f%2f%2f%2fxkPIksmT8FZxeDOAdi7i3aTzuPq7xjovYh9MEr2bPQPuAOvVZArKIsInx7kW1kJS2YALe3UO7BaFL%2f41Q3MwxOR2EDSUvyk4DOt~-1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1803957437.037078,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "isTablet",
+      "value": "false",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "isMobile",
+      "value": "false",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "isWireless",
+      "value": "false",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "aemserver",
+      "value": "PROD-P-dotcom",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "demdex",
+      "value": "67650220309497958763874206125036971695",
+      "domain": ".demdex.net",
+      "path": "/",
+      "expires": 1787973437.90614,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bm_sv",
+      "value": "4061C70ECAA8C057B955E881BECC573E~YAAQzR3fFxgDMZmcAQAA69eMrB7QWvWRL86oNys/I7jpFOt+g3xMmm/8FUNukg4IpJVZCupAmGerwVjzT4l1aGT6qaTrtTdx9E253So2G69OPZ0gwxolwAmIPZGJt8ftYFW+6hE1HWjLxNnCDCjr8tiRo47+E9nx6enas9iPNw+YOr+Ng3WzLbKQAU/Xzn/WAEGCVJkHZ9N1aPVJYelv3oh32VInK3fe7yQiZ6skZbPB69XuCxXRWS8OHbFpZQk=~1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1772428635.871889,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMCVS_1E22171B520E93BF0A490D44%40AdobeOrg",
+      "value": "1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AMCV_1E22171B520E93BF0A490D44%40AdobeOrg",
+      "value": "359503849%7CMCIDTS%7C20515%7CMCMID%7C67522211763652539653861110053189970886%7CMCAAMLH-1773026238%7C7%7CMCAAMB-1773026238%7CRKhpRz8krg2tLO6pguXWp5olkAcUniQYPHaMWWgdJ3xzPWQmdj0y%7CMCOPTOUT-1772428638s%7CNONE%7CvVersion%7C5.0.1",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806981438.034648,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "s_ecid",
+      "value": "MCMID%7C67522211763652539653861110053189970886",
+      "domain": ".fedex.com",
+      "path": "/",
+      "expires": 1806981438.188209,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.fedex.com",
+      "localStorage": [
+        {
+          "name": "ak_a",
+          "value": "2672F4BD931BDE44BB18CEA9666AA000"
+        },
+        {
+          "name": "ak_ax",
+          "value": "-1"
+        },
+        {
+          "name": "GULP_SC2",
+          "value": "ZXlJbVlteG5KQ0k2TUM0Mk56VXhOalU0TWpJME9USTNNVGN4TENJakpGTmVJam93ZlE9PQ=="
+        },
+        {
+          "name": "fdx_optim",
+          "value": "{\"id\":\"63874d95-00c7-486c-9a51-79b2a0feafa3\",\"expire\":1774840636532}"
+        }
+      ]
+    }
+  ]
+}
